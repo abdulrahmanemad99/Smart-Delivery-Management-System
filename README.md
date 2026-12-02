@@ -1,4 +1,4 @@
-# Smart Delivery Mangement System
+# Smart Delivery Management System
 
 About the Project
 
