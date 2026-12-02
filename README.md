@@ -4,7 +4,7 @@ About the Project
 
 This is my Python project for the OOP assignment.
 
-The idea of the project is to create a simple delivery management system that can store shipment information, manage delivery addresses, calculate delivery costs, and search for shipments using tracking codes.
+The idea of the project is to create a simple delivery mangement system that can store shipment information, manage delivery addresses, calculate delivery costs, and search for shipments using tracking codes.
 
 Classes Used
 
